@@ -22,7 +22,6 @@ public class ProcessMoment {
                 images.put(camera,camera.getCurrentPictureBase64());
             } catch (Exception e) {
                 System.out.println("Issue with camera " + camera.getName() + " : " + e.getMessage());
-                throw new RuntimeException(e);
             }
         });
 
