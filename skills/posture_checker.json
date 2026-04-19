@@ -1,0 +1,5 @@
+{
+  "name" : "Posture checker",
+  "task" : "Look at the scene and identify any person who is seated or at a desk/workstation.\n\nIf no person is visible, or no one is seated/at a workstation: output nothing at all.\n\nIf a person is seated, assess their posture:\n- If posture appears good (back upright, shoulders relaxed, screen at eye level, feet likely flat): output nothing at all.\n- If posture appears poor, output exactly this format:\n<notification>Posture alert: [describe the issue briefly, e.g. \"hunching forward\", \"neck tilted down\", \"slouching in chair\", \"leaning to one side\"]. Try to sit upright with your back supported.</notification>\n\nOnly trigger if there is a clear, obvious posture issue. Do not trigger for minor or ambiguous positions.\nOutput only the notification tag or nothing. No other text.",
+  "cooldown" : 600
+}

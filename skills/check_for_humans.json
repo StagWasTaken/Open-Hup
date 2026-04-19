@@ -1,0 +1,5 @@
+{
+  "name" : "Check for humans",
+  "task" : "Look at the scene and count the number of people visible.\n\nIf NO people are present: output nothing at all.\n\nIf ONE person is present: output exactly this format:\n<notification>1 human present. [Feature 1]. [Feature 2]. [Feature 3]. [Feature 4]. [Feature 5].</notification>\nReplace each [Feature] with a brief identifying detail (e.g. clothing color, hair, age, skin color, glasses).\n\nIf TWO OR MORE people are present: output exactly this format:\n<notification>X humans present.</notification>\nReplace X with the count.\n\nOutput only the tag or nothing. No other text.",
+  "cooldown" : 600
+}

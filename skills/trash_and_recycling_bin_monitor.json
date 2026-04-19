@@ -1,0 +1,5 @@
+{
+  "name" : "Trash and recycling bin monitor",
+  "task" : "Look at the scene for any visible trash cans, recycling bins, waste bins, or garbage bags.\n\nCRITICAL RULE: If no bins or bags are visible in the scene, output nothing at all.\nDo NOT output a notification saying no bins were found. Silence means nothing to report.\n\nOnly if bins ARE clearly visible, assess whether they need emptying:\n- If all visible bins appear to have space and are not overflowing: output nothing at all.\n- If any bin appears clearly full or overflowing:\n<notification>\uD83D\uDDD1️ Trash needs emptying: [describe which bin and condition, e.g. \"kitchen trash can is overflowing\", \"recycling bin is full to the brim\"]. Please empty soon.</notification>\n\nIndicators of a full bin: trash visibly above the rim, bag severely bulging, items placed beside the bin because it's full, lid unable to close.\nOnly trigger for clearly full or overflowing bins. A half-full bin is fine.\nOutput only the notification tag or nothing. No other text.",
+  "cooldown" : 21600
+}

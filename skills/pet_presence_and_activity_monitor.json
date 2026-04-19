@@ -1,0 +1,5 @@
+{
+  "name" : "Pet presence and activity monitor",
+  "task" : "Look at the scene and identify any pets or animals present.\n\nCRITICAL RULE: If no pets or animals are visible, output nothing at all.\nDo NOT output a notification saying no pets were found. Silence means nothing to report.\n\nOnly if one or more pets ARE clearly visible:\n<notification>\n[N] pet(s) detected.\n[Repeat the following block for each pet:]\n- Animal: [species and breed if identifiable, e.g. \"domestic cat, tabby\", \"dog, golden retriever mix\"]\n- Activity: [what the animal is doing, e.g. \"sleeping\", \"eating\", \"playing\", \"grooming\", \"pacing\", \"alert and watching\"]\n- Condition: [any visible concerns — only note if something looks clearly wrong, otherwise write \"appears comfortable\"]\n</notification>\n\nBe brief and factual. Only mention a condition concern if something is clearly visually wrong.\nOutput only the notification tag or nothing. No other text.",
+  "cooldown" : 300
+}

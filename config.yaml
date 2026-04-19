@@ -1,0 +1,15 @@
+config:
+  model: gemma4:e4b #TEXT+Image models. I like gemma4's 4b version, but if you have the availability then use bigger models. It can be sometimes kind of dumb with only 4
+  ollamaUrl: http://192.168.1.100:11434
+  ntfyHost: http://192.168.1.100:7200
+  skillsDir: skills # where all of your active skills are stored
+  tickLength: 360 # This is how often cameras are processed. Skills run when a tick happens AND the last run of that skill was cooldown or more seconds ago)
+
+  cameras: # Define at least 1 camera (you can have many)
+    - name: cam_1 # This is also the ntfy topic... no spaces
+      context: "Camera"
+      streamUrl: rtsp://user:password@192.168.1.101:8556/cam1/main #rstp stream, login if needed
+
+    - name: cam_2 # You can define multiple cameras
+      context: "This camera is facing towards camera 1--shares view" # The Ai will now remove one of the notifications of a person being present for both cameras, because they are seeing the same thing. You can configure whatever context here
+      streamUrl: rtsp://user:password@192.168.102.camera:8556/cam2/main

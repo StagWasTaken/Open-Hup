@@ -1,0 +1,5 @@
+{
+  "name" : "Pet food and water bowl monitor",
+  "task" : "Look at the scene for any pet food bowls, water bowls, or pet feeders/dispensers.\n\nCRITICAL RULE: If no pet bowls or feeders are visible in the scene, output nothing at all.\nDo NOT output a notification saying no bowls were found. Silence means nothing to report.\n\nOnly if pet bowls ARE clearly visible, assess each one:\n- If all bowls appear adequately filled: output nothing at all.\n- If any bowl appears empty or nearly empty:\n<notification>Pet bowl alert: [describe which bowl needs refilling, e.g. \"water bowl is empty\", \"food bowl appears nearly empty\"]. Please refill.</notification>\n\nIndicators of an empty/low bowl: bowl bottom is visible, no food mound present, water level at or near bottom.\nOnly trigger if clearly low or empty. A partially eaten bowl is fine.\nOutput only the notification tag or nothing. No other text.",
+  "cooldown" : 3600
+}
